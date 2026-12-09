@@ -1,0 +1,43 @@
+/* Thống kê Big Data */
+
+.dashboard-view { -fx-background-color: transparent; }
+.dashboard-run-row { -fx-padding: 2 0; }
+.run-job-button { -fx-padding: 10 15; }
+.metric-card {
+    -fx-background-color: -c-card;
+    -fx-background-radius: 12;
+    -fx-border-color: -c-line;
+    -fx-border-radius: 12;
+    -fx-border-width: 1;
+}
+.metric-card:hover { -fx-border-color: derive(-c-accent, 55%); -fx-effect: dropshadow(gaussian, rgba(32,39,51,0.06), 9, 0.08, 0, 2); }
+.metric-label { -fx-font-size: 10px; -fx-font-weight: bold; -fx-text-fill: -c-sub; }
+.metric-value { -fx-font-size: 27px; -fx-font-weight: bold; -fx-text-fill: -c-text; }
+.metric-detail { -fx-font-size: 10px; -fx-text-fill: -c-sub; }
+.chart-card {
+    -fx-background-color: -c-card;
+    -fx-background-radius: 12;
+    -fx-border-color: -c-line;
+    -fx-border-radius: 12;
+    -fx-border-width: 1;
+}
+.dashboard-charts { -fx-alignment: top-left; -fx-spacing: 12; }
+.chart { -fx-background-color: transparent; -fx-padding: 6; }
+.chart-title { -fx-font-size: 13px; -fx-font-weight: bold; -fx-text-fill: -c-text; }
+.chart-plot-background { -fx-background-color: transparent; }
+.chart-vertical-grid-lines, .chart-horizontal-grid-lines { -fx-stroke: -c-line; }
+.default-color0.chart-bar { -fx-bar-fill: -c-accent; }
+.default-color0.chart-pie { -fx-pie-color: -c-accent; }
+.default-color1.chart-pie { -fx-pie-color: -c-pie-1; }
+.default-color2.chart-pie { -fx-pie-color: -c-pie-2; }
+.default-color3.chart-pie { -fx-pie-color: -c-pie-3; }
+.default-color4.chart-pie { -fx-pie-color: -c-pie-4; }
+.summary-strip {
+    -fx-background-color: -c-card;
+    -fx-border-color: -c-line;
+    -fx-border-radius: 9;
+    -fx-background-radius: 9;
+    -fx-padding: 13 15;
+    -fx-text-fill: -c-sub;
+    -fx-font-size: 12px;
+}

@@ -1,0 +1,35 @@
+/* Chủ đề TỐI: chỉ khai báo màu (cùng tên biến với theme-light.css). */
+.root {
+    -c-bg: #151A22;
+    -c-card: #1D2430;
+    -c-card-soft: #222A37;
+    -c-block: #293341;
+    -c-text: #E8EDF4;
+    -c-sub: #A5B0C0;
+    -c-accent: #E17A43;
+    -c-accent-hover: #EB8955;
+    -c-accent-soft: #3A2A24;
+    -c-onaccent: #171B21;
+    -c-line: #303A49;
+    -c-today: #30251F;
+    -c-success: #83C9A1;
+    -c-success-soft: #20372E;
+    -c-error: #FF8A80;
+    -c-error-soft: #3A2427;
+    -c-warning: #F0A860;
+    -c-warning-soft: #392B1E;
+    -c-info: #8AB0FF;
+    -c-info-soft: #1F2A44;
+
+    /* màu phụ của lịch, thanh cuộn, biểu đồ */
+    -c-grid: #2B3441;
+    -c-today-col: #201F20;
+    -c-block-hover: #323D4C;
+    -c-event-line: #3A4554;
+    -c-stripe: #7F8B9C;
+    -c-thumb: #526074;
+    -c-pie-1: #B8795B;
+    -c-pie-2: #7F91A8;
+    -c-pie-3: #637183;
+    -c-pie-4: #C8A390;
+}

@@ -1,0 +1,89 @@
+/* Lịch tuần + màu sự kiện theo loại */
+
+.week-view { -fx-background-color: transparent; }
+.calendar-toolbar { -fx-padding: 4 1 0 1; -fx-spacing: 12; }
+.date-controls { -fx-spacing: 6; }
+.date-range {
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+    -fx-text-fill: -c-text;
+    -fx-padding: 0 5;
+}
+.calendar-header {
+    -fx-background-color: -c-card;
+    -fx-background-radius: 10 10 0 0;
+    -fx-border-color: -c-line -c-line transparent -c-line;
+    -fx-border-radius: 10 10 0 0;
+    -fx-padding: 5 0;
+}
+.calendar-gutter { -fx-background-color: -c-card; }
+.day-header {
+    -fx-padding: 7 2 9 2;
+    -fx-background-color: transparent;
+    -fx-border-color: transparent -c-line transparent transparent;
+}
+.day-name { -fx-font-size: 10px; -fx-font-weight: bold; -fx-text-fill: -c-sub; }
+.date-number {
+    -fx-background-color: transparent;
+    -fx-background-radius: 20;
+    -fx-alignment: center;
+    -fx-min-width: 30px;
+    -fx-pref-width: 30px;
+    -fx-min-height: 30px;
+    -fx-pref-height: 30px;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+}
+.today-header { -fx-background-color: -c-today; }
+.today-header .day-name { -fx-text-fill: -c-accent; }
+.date-number.today-number { -fx-background-color: -c-accent; -fx-text-fill: -c-onaccent; }
+.calendar-scroll { -fx-background-color: transparent; -fx-background: transparent; -fx-border-color: -c-line; -fx-border-radius: 0 0 10 10; -fx-background-radius: 0 0 10 10; }
+.calendar-scroll > .viewport { -fx-background-color: transparent; }
+.calendar-grid { -fx-background-color: -c-card; }
+.hour-gutter { -fx-background-color: -c-card; }
+.hour-label { -fx-font-size: 10px; -fx-text-fill: -c-sub; -fx-padding: 0 7 0 0; }
+.day-col {
+    -fx-background-color: -c-card;
+    -fx-border-color: transparent -c-line transparent transparent;
+    -fx-border-width: 0 1 0 0;
+}
+.day-col.today-col { -fx-background-color: -c-today-col; }
+.hour-line { -fx-background-color: -c-grid; }
+.now-line { -fx-background-color: -c-accent; -fx-effect: dropshadow(gaussian, rgba(184,90,43,0.22), 5, 0.10, 0, 0); }
+.event-normal, .event-conflict {
+    -fx-background-color: -c-block;
+    -fx-background-radius: 7;
+    -fx-border-radius: 7;
+    -fx-border-width: 1;
+    -fx-cursor: hand;
+}
+.event-normal { -fx-border-color: -c-event-line; }
+.event-conflict { -fx-border-color: -c-accent; -fx-border-style: dashed; -fx-background-color: -c-today; }
+.event-normal:hover { -fx-background-color: -c-block-hover; -fx-border-color: derive(-c-accent, 35%); -fx-effect: dropshadow(gaussian, rgba(32,39,51,0.12), 8, 0.10, 0, 2); }
+.event-conflict:hover { -fx-effect: dropshadow(gaussian, rgba(184,90,43,0.18), 8, 0.10, 0, 2); }
+.stripe { -fx-background-color: -c-stripe; -fx-background-radius: 7 0 0 7; }
+.stripe-conflict { -fx-background-color: -c-accent; -fx-background-radius: 7 0 0 7; }
+.block-tag { -fx-text-fill: -c-sub; -fx-font-size: 9px; -fx-font-weight: bold; }
+.block-title { -fx-font-size: 11px; -fx-font-weight: normal; }
+
+/* Sự kiện theo loại: Thi = đỏ, Deadline = cam, Họp = xanh dương, Học = xanh lá, Khác = xám */
+.event-normal.type-thi      { -fx-background-color: -c-error-soft; }
+.event-normal.type-deadline { -fx-background-color: -c-warning-soft; }
+.event-normal.type-hop      { -fx-background-color: -c-info-soft; }
+.event-normal.type-hoc      { -fx-background-color: -c-success-soft; }
+.event-normal.type-thi:hover      { -fx-background-color: derive(-c-error-soft, -3%);   -fx-border-color: -c-error; }
+.event-normal.type-deadline:hover { -fx-background-color: derive(-c-warning-soft, -3%); -fx-border-color: -c-warning; }
+.event-normal.type-hop:hover      { -fx-background-color: derive(-c-info-soft, -3%);    -fx-border-color: -c-info; }
+.event-normal.type-hoc:hover      { -fx-background-color: derive(-c-success-soft, -3%); -fx-border-color: -c-success; }
+.type-thi .stripe      { -fx-background-color: -c-error; }
+.type-deadline .stripe { -fx-background-color: -c-warning; }
+.type-hop .stripe      { -fx-background-color: -c-info; }
+.type-hoc .stripe      { -fx-background-color: -c-success; }
+.type-thi .block-tag      { -fx-text-fill: -c-error; }
+.type-deadline .block-tag { -fx-text-fill: -c-warning; }
+.type-hop .block-tag      { -fx-text-fill: -c-info; }
+.type-hoc .block-tag      { -fx-text-fill: -c-success; }
+/* Trùng lịch luôn giữ viền đứt màu accent, ưu tiên hơn màu loại */
+.event-conflict { -fx-background-color: -c-today; }
+.event-conflict .stripe-conflict { -fx-background-color: -c-accent; }
+.event-conflict .block-tag { -fx-text-fill: -c-accent; }

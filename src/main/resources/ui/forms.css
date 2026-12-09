@@ -1,0 +1,103 @@
+/* Ô nhập, bảng, danh sách, hộp thoại */
+
+.text-field, .combo-box-base, .date-picker .text-field {
+    -fx-background-color: -c-card;
+    -fx-border-color: -c-line;
+    -fx-background-radius: 7;
+    -fx-border-radius: 7;
+    -fx-text-fill: -c-text;
+    -fx-padding: 7 9;
+}
+.text-area { -fx-background-color: -c-card; -fx-border-color: -c-line; -fx-border-radius: 7; -fx-background-radius: 7; }
+.text-area .content { -fx-background-color: -c-card; }
+.text-area, .text-field { -fx-highlight-fill: -c-accent; }
+.text-field:focused, .text-area:focused, .combo-box-base:focused, .date-picker:focused {
+    -fx-border-color: derive(-c-accent, 15%);
+    -fx-effect: dropshadow(gaussian, rgba(184,90,43,0.12), 6, 0.10, 0, 0);
+}
+.list-view, .table-view { -fx-background-color: -c-card; -fx-border-color: -c-line; -fx-border-radius: 8; -fx-background-radius: 8; }
+.list-cell { -fx-background-color: transparent; -fx-text-fill: -c-text; -fx-padding: 9 10; }
+.table-row-cell { -fx-background-color: transparent; -fx-text-fill: -c-text; -fx-padding: 0; -fx-cell-size: 38px; }
+.list-cell:filled:hover, .table-row-cell:filled:hover { -fx-background-color: -c-block; }
+.list-cell:selected, .table-row-cell:selected { -fx-background-color: -c-accent-soft; -fx-text-fill: -c-text; }
+.table-view .column-header-background { -fx-background-color: -c-block; }
+.table-view .column-header, .table-view .filler { -fx-background-color: -c-block; -fx-border-color: -c-line; -fx-size: 34px; }
+.table-view .column-header .label { -fx-text-fill: -c-sub; -fx-font-size: 11px; -fx-font-weight: bold; }
+.table-cell {
+    -fx-text-fill: -c-text;
+    -fx-border-color: transparent transparent -c-line transparent;
+    -fx-padding: 0 10;
+    -fx-alignment: center-left;
+}
+.table-cell.check-box-table-cell { -fx-alignment: center; -fx-padding: 0; }
+.table-view .column-header .label { -fx-alignment: center-left; }
+.scroll-pane, .scroll-pane > .viewport { -fx-background-color: transparent; }
+.scroll-bar:vertical, .scroll-bar:horizontal { -fx-background-color: transparent; }
+.scroll-bar .thumb { -fx-background-color: -c-thumb; -fx-background-radius: 8; }
+.scroll-bar .track { -fx-background-color: transparent; }
+
+.dialog-pane { -fx-background-color: -c-card; }
+.dialog-pane .label { -fx-text-fill: -c-text; }
+.dialog-pane .header-panel { -fx-background-color: -c-card-soft; }
+.conflict-dialog { -fx-border-color: -c-accent; -fx-border-style: dashed; -fx-border-width: 1; }
+.conflict-high { -fx-text-fill: -c-accent; -fx-font-weight: bold; }
+.error-text { -fx-text-fill: -c-accent; }
+.reminder-popup {
+    -fx-background-color: -c-card;
+    -fx-border-color: -c-accent;
+    -fx-border-width: 1;
+    -fx-background-radius: 10;
+    -fx-border-radius: 10;
+    -fx-padding: 14;
+    -fx-effect: dropshadow(gaussian, rgba(32,39,51,0.18), 16, 0.12, 0, 4);
+}
+
+/* Ô số (Spinner): một khung duy nhất, nút lên/xuống gọn bên phải */
+.spinner {
+    -fx-background-color: -c-card;
+    -fx-background-radius: 7;
+    -fx-border-color: -c-line;
+    -fx-border-radius: 7;
+    -fx-padding: 0;
+}
+.spinner .text-field,
+.spinner .text-field:focused {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+    -fx-background-radius: 0;
+    -fx-border-radius: 0;
+    -fx-effect: none;
+    -fx-padding: 6 8;
+}
+.spinner .increment-arrow-button,
+.spinner .decrement-arrow-button {
+    -fx-background-color: -c-block;
+    -fx-background-insets: 0;
+    -fx-padding: 0 7;
+    -fx-cursor: hand;
+}
+.spinner .increment-arrow-button { -fx-background-radius: 0 6 0 0; }
+.spinner .decrement-arrow-button { -fx-background-radius: 0 0 6 0; }
+.spinner .increment-arrow-button:hover,
+.spinner .decrement-arrow-button:hover { -fx-background-color: -c-accent-soft; }
+.spinner .increment-arrow,
+.spinner .decrement-arrow { -fx-background-color: -c-sub; }
+
+/* Radio và checkbox theo màu nhấn của app */
+.radio-button, .check-box { -fx-text-fill: -c-text; -fx-cursor: hand; }
+.radio-button .radio {
+    -fx-background-color: -c-line, -c-card;
+    -fx-background-insets: 0, 1.5;
+    -fx-background-radius: 10, 10;
+}
+.radio-button:selected .radio { -fx-background-color: -c-accent, -c-card; }
+.radio-button .dot { -fx-background-color: transparent; }
+.radio-button:selected .dot { -fx-background-color: -c-accent; }
+.check-box .box {
+    -fx-background-color: -c-line, -c-card;
+    -fx-background-insets: 0, 1.5;
+    -fx-background-radius: 5, 4;
+}
+.check-box:selected .box { -fx-background-color: -c-accent, -c-accent; }
+.check-box .mark { -fx-background-color: transparent; }
+.check-box:selected .mark { -fx-background-color: -c-onaccent; }

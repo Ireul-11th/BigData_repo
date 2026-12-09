@@ -1,0 +1,29 @@
+/* Nền, chữ, icon dùng chung */
+
+.root {
+    -fx-font-family: "Inter", "Segoe UI", "System", sans-serif;
+    -fx-font-size: 13px;
+    -fx-background-color: -c-bg;
+}
+
+
+.label { -fx-text-fill: -c-text; }
+.sub { -fx-text-fill: -c-sub; -fx-font-size: 11px; }
+.title { -fx-font-size: 20px; -fx-font-weight: bold; }
+.section { -fx-font-size: 16px; -fx-font-weight: bold; }
+.page-title { -fx-font-size: 22px; -fx-font-weight: bold; }
+.page-subtitle { -fx-font-size: 12px; -fx-text-fill: -c-sub; }
+.eyebrow { -fx-font-size: 10px; -fx-font-weight: bold; -fx-text-fill: -c-sub; }
+.brand-subtitle { -fx-font-size: 9px; -fx-font-weight: bold; -fx-text-fill: -c-sub; }
+
+/* Icon nét (Icons.java) */
+.icon {
+    -fx-fill: transparent;
+    -fx-stroke: -c-sub;
+    -fx-stroke-width: 1.5;
+    -fx-stroke-line-cap: round;
+    -fx-stroke-line-join: round;
+}
+.nav-button:hover .icon { -fx-stroke: -c-text; }
+.nav-button.selected .icon { -fx-stroke: -c-accent; }
+.button.primary .icon { -fx-stroke: -c-onaccent; }

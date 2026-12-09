@@ -1,0 +1,35 @@
+/* Chủ đề SÁNG: chỉ khai báo màu. Mọi file khác dùng lại các biến này. */
+.root {
+    -c-bg: #F3F5F8;
+    -c-card: #FFFFFF;
+    -c-card-soft: #FAFBFC;
+    -c-block: #F0F2F5;
+    -c-text: #202733;
+    -c-sub: #687384;
+    -c-accent: #B85A2B;
+    -c-accent-hover: #A64C21;
+    -c-accent-soft: #FCEEE6;
+    -c-onaccent: #FFFFFF;
+    -c-line: #E1E6ED;
+    -c-today: #FFF4ED;
+    -c-success: #2E7655;
+    -c-success-soft: #EAF5EF;
+    -c-error: #BA1A1A;
+    -c-error-soft: #FFEDEA;
+    -c-warning: #AC5B09;
+    -c-warning-soft: #FFF4E5;
+    -c-info: #1D4ED8;
+    -c-info-soft: #EFF6FF;
+
+    /* màu phụ của lịch, thanh cuộn, biểu đồ */
+    -c-grid: #E8ECF1;
+    -c-today-col: #FFFAF6;
+    -c-block-hover: #E8ECF1;
+    -c-event-line: #E0E4EA;
+    -c-stripe: #A3ACB9;
+    -c-thumb: #C4CBD5;
+    -c-pie-1: #D5A184;
+    -c-pie-2: #8A96A7;
+    -c-pie-3: #B8C0CA;
+    -c-pie-4: #E5C7B5;
+}

@@ -1,0 +1,62 @@
+/* Thanh công cụ trên cùng: logo, tab, nút xuất */
+
+.app-root { -fx-background-color: -c-bg; }
+.page-host { -fx-background-color: transparent; }
+.toolbar {
+    -fx-background-color: -c-card;
+    -fx-padding: 13 20;
+    -fx-spacing: 14;
+    -fx-border-color: transparent transparent -c-line transparent;
+}
+.brand-lockup { -fx-spacing: 11; }
+.brand-mark {
+    -fx-background-color: -c-accent;
+    -fx-background-radius: 9;
+    -fx-text-fill: -c-onaccent;
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+    -fx-alignment: center;
+    -fx-min-width: 34px;
+    -fx-pref-width: 34px;
+    -fx-min-height: 34px;
+    -fx-pref-height: 34px;
+}
+.brand-text { -fx-spacing: 2; }
+.toolbar .title { -fx-font-size: 15px; -fx-font-weight: bold; }
+.toolbar-actions { -fx-spacing: 6; }
+
+/* Thanh công cụ: nhóm tab dạng segmented control, ô trắng trượt theo tab */
+.toolbar { -fx-padding: 11 20; }
+.segmented {
+    -fx-background-color: -c-bg;
+    -fx-background-radius: 9;
+    -fx-border-color: -c-line;
+    -fx-border-radius: 9;
+    -fx-padding: 3;
+    -fx-spacing: 2;
+}
+.tab-indicator {
+    -fx-background-color: -c-card;
+    -fx-background-radius: 6;
+    -fx-border-color: -c-line;
+    -fx-border-radius: 6;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.12), 3, 0, 0, 1);
+}
+.segmented .button.toolbar-button {
+    -fx-background-color: transparent;
+    -fx-background-radius: 6;
+    -fx-padding: 6 15;
+    -fx-text-fill: -c-sub;
+    -fx-effect: none;
+}
+.segmented .button.toolbar-button:hover { -fx-background-color: transparent; -fx-text-fill: -c-text; }
+.segmented .button.toolbar-button.selected {
+    -fx-background-color: transparent;
+    -fx-text-fill: -c-text;
+    -fx-font-weight: bold;
+}
+.button.export-button { -fx-padding: 8 14; }
+.button.secondary-button .icon { -fx-stroke: -c-sub; }
+
+/* Tab trong segmented control không hiện viền focus cam (ô trắng đã báo tab đang chọn) */
+.segmented .button.toolbar-button:focused { -fx-border-color: transparent; }

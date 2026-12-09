@@ -1,0 +1,57 @@
+/* Chip trạng thái Hadoop + thanh trạng thái dưới */
+
+.status-bar {
+    -fx-background-color: -c-card;
+    -fx-padding: 8 12;
+    -fx-spacing: 8;
+    -fx-border-color: -c-line transparent transparent transparent;
+}
+.status-pill {
+    -fx-background-color: -c-block;
+    -fx-background-radius: 7;
+    -fx-padding: 6 9;
+    -fx-font-size: 10px;
+    -fx-text-fill: -c-sub;
+}
+.hadoop-status.is-connected { -fx-background-color: -c-success-soft; -fx-text-fill: -c-success; -fx-font-weight: bold; }
+.hadoop-status.is-error { -fx-background-color: -c-accent-soft; -fx-text-fill: -c-accent; -fx-font-weight: bold; }
+.status-bar.status-error { -fx-background-color: -c-card; }
+.status-bar.status-error .label { -fx-text-fill: -c-accent; }
+.next-reminder-status { -fx-text-overrun: ellipsis; }
+
+.status-chip {
+    -fx-background-color: -c-bg;
+    -fx-background-radius: 999;
+    -fx-border-color: -c-line;
+    -fx-border-radius: 999;
+    -fx-padding: 5 6 5 12;
+    -fx-spacing: 8;
+}
+.status-dot {
+    -fx-background-color: -c-warning;
+    -fx-background-radius: 8;
+    -fx-min-width: 8px; -fx-pref-width: 8px; -fx-max-width: 8px;
+    -fx-min-height: 8px; -fx-pref-height: 8px; -fx-max-height: 8px;
+}
+.status-chip.is-connected .status-dot { -fx-background-color: -c-success; }
+.status-chip.is-error .status-dot { -fx-background-color: -c-error; }
+.status-chip .hadoop-status,
+.status-chip .hadoop-status.is-connected,
+.status-chip .hadoop-status.is-error {
+    -fx-background-color: transparent;
+    -fx-padding: 0;
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+    -fx-text-fill: -c-text;
+}
+.button.chip-button {
+    -fx-background-color: -c-card;
+    -fx-background-radius: 999;
+    -fx-border-color: -c-line;
+    -fx-border-radius: 999;
+    -fx-padding: 4 11;
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+}
+.button.chip-button:hover { -fx-background-color: -c-block; }
+.status-bar.status-error .label { -fx-text-fill: -c-sub; }

@@ -1,0 +1,26 @@
+/* Trang đơn giản, card dùng chung */
+
+.simple-page, .import-view { -fx-background-color: transparent; -fx-padding: 8; -fx-spacing: 14; }
+.surface-card {
+    -fx-background-color: -c-card;
+    -fx-background-radius: 12;
+    -fx-border-color: -c-line;
+    -fx-border-radius: 12;
+    -fx-border-width: 1;
+    -fx-padding: 16;
+}
+.surface-card:hover { -fx-border-color: derive(-c-line, -5%); }
+.settings-view { -fx-background-color: transparent; -fx-border-color: transparent; }
+.settings-content { -fx-spacing: 14; -fx-background-color: transparent; }
+.form-label { -fx-font-size: 11px; -fx-font-weight: bold; -fx-text-fill: -c-sub; }
+.form-action-row { -fx-padding: 2 0 0 0; }
+.source-switcher {
+    -fx-background-color: -c-block;
+    -fx-background-radius: 8;
+    -fx-padding: 8 10;
+}
+.source-switcher .radio-button { -fx-font-size: 11px; }
+.result-actions { -fx-padding: 6 0 0 0; }
+.danger-button { -fx-text-fill: -c-accent; -fx-background-color: -c-accent-soft; }
+.danger-button:hover { -fx-background-color: derive(-c-accent-soft, -5%); }
+.hadoop-status { -fx-text-overrun: ellipsis; }

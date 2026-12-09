@@ -1,0 +1,29 @@
+/* Trang Cài đặt */
+
+.settings-view { -fx-background-color: transparent; }
+.settings-scroll,
+.settings-scroll > .viewport { -fx-background-color: transparent; -fx-background: transparent; }
+.settings-content { -fx-spacing: 14; -fx-background-color: transparent; }
+
+.settings-card { -fx-spacing: 14; }
+.settings-card-head { -fx-spacing: 3; }
+.settings-card .section { -fx-font-size: 15px; }
+
+.field-label { -fx-font-size: 12px; -fx-text-fill: -c-sub; -fx-font-weight: bold; }
+.field-hint { -fx-font-size: 11px; -fx-text-fill: -c-sub; }
+.option-row { -fx-spacing: 20; }
+.settings-view .check-box { -fx-padding: 2 0 0 0; }
+
+/* Thanh Lưu / Hủy ghim ở đáy trang */
+.settings-footer {
+    -fx-background-color: -c-card;
+    -fx-border-color: -c-line transparent transparent transparent;
+    -fx-padding: 11 20;
+    -fx-spacing: 10;
+    -fx-alignment: center-right;
+}
+
+/* Kết quả "Kiểm tra kết nối" */
+.test-result { -fx-font-size: 12px; -fx-font-weight: bold; -fx-text-fill: -c-sub; }
+.test-result.ok { -fx-text-fill: -c-success; }
+.test-result.fail { -fx-text-fill: -c-error; }

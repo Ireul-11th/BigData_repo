@@ -1,0 +1,43 @@
+/* Nút bấm */
+
+.button {
+    -fx-background-color: -c-block;
+    -fx-text-fill: -c-text;
+    -fx-background-radius: 8;
+    -fx-border-radius: 8;
+    -fx-border-color: transparent;
+    -fx-border-width: 1;
+    -fx-padding: 9 13;
+    -fx-cursor: hand;
+    -fx-font-size: 12px;
+}
+.button:hover {
+    -fx-background-color: derive(-c-block, -4%);
+    -fx-effect: dropshadow(gaussian, rgba(32,39,51,0.09), 8, 0.10, 0, 2);
+}
+.button:pressed { -fx-opacity: 0.92; }
+.button:focused { -fx-border-color: derive(-c-accent, 18%); }
+.button:disabled { -fx-opacity: 0.55; }
+.button.primary {
+    -fx-background-color: -c-accent;
+    -fx-text-fill: -c-onaccent;
+    -fx-font-weight: bold;
+}
+.button.primary:hover { -fx-background-color: -c-accent-hover; }
+.button.create-event-button { -fx-padding: 12 14; -fx-font-size: 13px; }
+.button.export-button { -fx-padding: 10 14; }
+.button.toolbar-button { -fx-background-color: transparent; -fx-padding: 10 12; }
+.button.toolbar-button:hover { -fx-background-color: -c-block; -fx-effect: none; }
+.button.toolbar-button.selected {
+    -fx-background-color: -c-accent-soft;
+    -fx-text-fill: -c-accent;
+    -fx-font-weight: bold;
+}
+.button.secondary-button { -fx-background-color: -c-card; -fx-border-color: -c-line; }
+.button.secondary-button:hover { -fx-background-color: -c-block; }
+.button.calendar-arrow { -fx-min-width: 34px; -fx-pref-width: 34px; -fx-padding: 7 8; -fx-font-size: 21px; -fx-font-weight: normal; }
+.button.today-button { -fx-font-weight: bold; }
+
+/* Phản hồi khi nhấn: chỉ đổi màu, KHÔNG phóng/thu nút (tránh nhòe chữ và lệch vùng bấm) */
+.button.primary:pressed { -fx-background-color: derive(-c-accent-hover, -8%); -fx-opacity: 1; }
+.nav-button:pressed { -fx-background-color: -c-accent-soft; -fx-opacity: 1; }
